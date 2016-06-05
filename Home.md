@@ -3,4 +3,4 @@ flatex is written in the macro-language of [flatassembler](http://flatassembler.
 
 Nevertheless it is awes0me.
 
-I provided an example _test.sba_, but you should have a look into the _documentation_.
+I provided an example [test.sba](https://github.com/sivizius/flatex/blob/master/test.sba), but you should have a look into the [documentation](https://github.com/sivizius/flatex/wiki/documentation).
