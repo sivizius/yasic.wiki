@@ -1,4 +1,4 @@
-flat expressions version 0.9.1.0.
+yet another programming language again version 0.9.1.0.
 
 Copyright (c) 2016, Sebastian Walz.
 
