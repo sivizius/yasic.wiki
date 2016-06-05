@@ -1,5 +1,11 @@
-flat expressions version 0.9.1.0. Copyright (c) 2016, Sebastian Walz. All rights reserved.
+flat expressions version 0.9.1.0.
+
+Copyright (c) 2016, Sebastian Walz.
+
+All rights reserved.
+
 Copyright remains Sebastian Walz, and as such any Copyright notices in the code are not to be removed.
+
 Redistribution and use in source, with or without modification, are permitted provided that the following
 conditions are met:
 
